@@ -255,22 +255,29 @@ $GLOBALS['-projects'] = [
 				'A' => ['213.133.109.218'],
 				'AAAA' => ['2a01:4f8:222:1750::2'],
 				],
+			'*.corp.%domain.' => [
+				'CNAME' => ['corp.%domain.'],
+				],
 			'corp2.%domain.' => [
 				'A' => ['88.99.217.156'],
 				'AAAA' => ['2a01:4f8:10a:42a3::2'],
+				],
+			'*.corp2.%domain.' => [
+				'CNAME' => ['corp2.%domain.'],
 				],
 			'edu.%domain.' => [
 				'A' => ['213.133.109.218'],
 				'AAAA' => ['2a01:4f8:222:1750::2'],
 				],
-			'*.corp.%domain.' => [
-				'CNAME' => ['corp.%domain.'],
-				],
-			'*.corp2.%domain.' => [
-				'CNAME' => ['corp2.%domain.'],
-				],
 			'*.edu.%domain.' => [
 				'CNAME' => ['edu.%domain.'],
+				],
+			'tools.%domain.' => [
+				'A' => ['213.133.109.218'],
+				'AAAA' => ['2a01:4f8:222:1750::2'],
+				],
+			'*.tools.%domain.' => [
+				'CNAME' => ['tools.%domain.'],
 				],
 			],
 		'wikitrans.net' => [
