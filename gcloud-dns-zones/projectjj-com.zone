@@ -16,4 +16,7 @@ _dmarc.projectjj.com. 43200 IN TXT "v=DMARC1; p=none; rua=mailto:dmarc-reports@t
 timber.projectjj.com. 43200 IN A 5.9.18.201
 timber.projectjj.com. 43200 IN AAAA 2a01:4f8:160:92cf::2
 timber.projectjj.com. 43200 IN TXT "v=spf1 include:projectjj.com ~all"
+panther.projectjj.com. 43200 IN A 62.83.148.132
+panther.projectjj.com. 43200 IN AAAA 2a03:4000:1c:12ac::
+panther.projectjj.com. 43200 IN TXT "v=spf1 include:projectjj.com ~all"
 apertium.projectjj.com. 43200 IN CNAME oqaa.projectjj.com.

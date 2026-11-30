@@ -114,6 +114,26 @@ $GLOBALS['-templates'] = [
 			],
 		],
 
+	'panther-base' => [
+		'%domain.' => [
+			'A' => ['62.83.148.132'],
+			'AAAA' => ['2a03:4000:1c:12ac::'],
+			],
+		'*.%domain.' => [
+			'CNAME' => ['%domain.'],
+			],
+		'_dmarc.%domain.' => [
+			'TXT' => ['v=DMARC1; p=none; rua=mailto:dmarc-reports@tinodidriksen.com'],
+			],
+		],
+	'panther-mx' => [
+		'%template' => 'panther-base',
+		'%domain.' => [
+			'MX' => ['10 mail.projectjj.com.'],
+			'TXT' => ['google-site-verification=dDCWHjXgRUCemnG36GYPWNtUIa0V_5FL2nC4J4jAB9g', 'v=spf1 include:_spf.google.com include:projectjj.com ~all'],
+			],
+		],
+
 	'apertium-base' => [
 		'%domain.' => [
 			'A' => ['144.76.217.21'],
@@ -308,9 +328,24 @@ $GLOBALS['-projects'] = [
 			'%template' => 'wolf-mx',
 			],
 		'pjj.cc' => [
-			'%template' => 'wolf-mx',
+			'%template' => 'panther-mx',
 			'gitlab.%domain.' => [
 				'CNAME' => ['oqaa.projectjj.com.'],
+				],
+			'v1.%domain.' => [
+				'CNAME' => ['%domain.'],
+				],
+			'v2.%domain.' => [
+				'CNAME' => ['%domain.'],
+				],
+			'v3.%domain.' => [
+				'CNAME' => ['%domain.'],
+				],
+			'www.%domain.' => [
+				'CNAME' => ['%domain.'],
+				],
+			'*.%domain.' => [
+				'CNAME' => ['timber.projectjj.com.'],
 				],
 			],
 		'projectjj.com' => [
@@ -337,6 +372,11 @@ $GLOBALS['-projects'] = [
 			'timber.%domain.' => [
 				'A' => ['5.9.18.201'],
 				'AAAA' => ['2a01:4f8:160:92cf::2'],
+				'TXT' => ['v=spf1 include:projectjj.com ~all'],
+				],
+			'panther.%domain.' => [
+				'A' => ['62.83.148.132'],
+				'AAAA' => ['2a03:4000:1c:12ac::'],
 				'TXT' => ['v=spf1 include:projectjj.com ~all'],
 				],
 			'apertium.%domain.' => [
